@@ -1,0 +1,5 @@
+fsrs>=6.1.0
+PyYAML>=6.0.2
+pytest>=8.0.0
+ruff>=0.14.0
+basedpyright>=1.35.0
